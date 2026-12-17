@@ -1,0 +1,22 @@
+# Base de dados local (dados de clientes e códigos) — nunca para o GitHub
+data/*.db
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Segredos e configuração local
+.env
+config.local.json
+
+# Backups
+backups/
+
+# Sistema operativo e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
