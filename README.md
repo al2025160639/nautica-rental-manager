@@ -35,14 +35,10 @@ python3 main.py
 
 ---
 
-## Contas de acesso (padrão)
+## Acesso
 
-| Utilizador       | Código | Função      |
-|-----------------|--------|-------------|
-| Patrão          | 1234   | Staff       |
-| Colaborador Demo| 0001   | Colaborador |
-
-> ⚠️ Alterar os códigos após a primeira utilização via **⚙️ Staff → Editar Utilizador**.
+O acesso à aplicação é feito com códigos definidos pela equipa responsável.
+Por segurança, os códigos de acesso não são publicados neste repositório e devem ser alterados após a primeira utilização via **⚙️ Staff → Editar Utilizador**.
 
 ---
 
